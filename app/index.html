@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Hearth Ledger — one household's budget, kept in the open: November 2026 income, spending, savings goals and a plan built on real BLS and Census figures.">
+<title>Hearth Ledger — The Okafor household budget</title>
+<link rel="stylesheet" href="style.css">
+<script type="module" src="main.js"></script>
+</head>
+<body>
+<header class="masthead">
+  <div class="masthead-inner">
+    <a class="wordmark" href="#/">Hearth <span>Ledger</span></a>
+    <span class="household">The Okafor household · Columbus, Ohio</span>
+    <label class="month-picker">Month
+      <select id="month-picker" aria-label="Choose month"></select>
+    </label>
+  </div>
+  <nav class="nav" aria-label="Sections">
+    <a href="#/" data-route="">Overview</a>
+    <a href="#/budget" data-route="budget">Budget</a>
+    <a href="#/transactions" data-route="transactions">Transactions</a>
+    <a href="#/goals" data-route="goals">Goals</a>
+    <a href="#/plan" data-route="plan">Plan</a>
+  </nav>
+</header>
+<main id="app" aria-live="polite"></main>
+<footer>
+  <p>Example household: the Okafor ledger is fictional, written for this
+  site. National figures are labelled with their source and year — Bureau of
+  Labor Statistics, Consumer Expenditure Survey 2024; U.S. Census Bureau,
+  American Community Survey 2024; the 50/30/20 rule from Warren &amp; Tyagi,
+  <i>All Your Worth</i> (2005).</p>
+  <p>Your edits are saved in this browser only, on this device.
+  <button class="secondary small" id="reset-data" type="button">Reset the example data</button></p>
+</footer>
+<div id="toast" class="toast" hidden></div>
+</body>
+</html>
